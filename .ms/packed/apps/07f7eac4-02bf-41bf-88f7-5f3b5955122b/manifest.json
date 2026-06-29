@@ -1,0 +1,21 @@
+{
+  "cliVersion": "0.9.2",
+  "manifestVersion": "0.0",
+  "clientDirectory": "client",
+  "hasCustomMiddleTier": true,
+  "functionsPackage": {
+    "path": "functions.zip",
+    "archive": "zip",
+    "compression": "deflate"
+  },
+  "routes": {
+    "/": {
+      "type": "client",
+      "path": "index.html"
+    },
+    "/functions/refreshData": {
+      "type": "function",
+      "path": "functions/refreshData.js"
+    }
+  }
+}

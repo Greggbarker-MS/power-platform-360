@@ -1,0 +1,20 @@
+{
+  "version": "0.0",
+  "appId": "60c4b02c-6c99-4d54-9eb0-b5aff0560ada",
+  "appDisplayName": "Power Platform 360",
+  "environmentId": "d4398ebd-d181-e16a-bb50-aa52ee0e4306",
+  "description": " ",
+  "repoType": "native",
+  "cloud": "public",
+  "buildPath": "./dist",
+  "buildCommand": "npm run build",
+  "buildEntryPoint": "index.html",
+  "connectionReferences": {},
+  "databaseReferences": {},
+  "functions": {
+    "baseDirectory": "functions"
+  },
+  "appSettings": {
+    "showHeader": true
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "generatedAt": "2026-06-29T11:23:08.2042673-04:00",
+  "commandName": "goviq",
+  "summary": {
+    "tenant_name": "Unknown",
+    "total_resources": 250,
+    "apps": 101,
+    "flows": 60,
+    "agents": 89,
+    "environments": 24,
+    "environment_groups": 3,
+    "connectors": 12,
+    "makers": 5,
+    "orphaned": 153,
+    "quarantined": 0,
+    "all_resources": 250,
+    "all_info": 274
+  },
+  "resourceComposition": {
+    "labels": [
+      "Apps",
+      "Flows",
+      "Agents"
+    ],
+    "counts": [
+      101,
+      60,
+      89
+    ],
+    "percentages": [
+      40.4,
+      24.0,
+      35.6
+    ]
+  },
+  "adoptionOverTime": {
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "new_resource_counts": [
+      5,
+      1,
+      2,
+      1,
+      26,
+      215
+    ],
+    "cumulative_counts": [
+      5,
+      6,
+      8,
+      9,
+      35,
+      250
+    ]
+  },
+  "topMakers": [
+    {
+      "name": "System (00000000-0000-0000-0000-5157eaa02fcd)",
+      "resource_count": 80,
+      "subtitle": "80 apps, 0 flows, 0 agents"
+    },
+    {
+      "name": "System (00000000-0000-0000-0000-000000000000)",
+      "resource_count": 71,
+      "subtitle": "0 apps, 0 flows, 71 agents"
+    },
+    {
+      "name": "Gregg Barker",
+      "resource_count": 65,
+      "subtitle": "17 apps, 32 flows, 16 agents"
+    },
+    {
+      "name": "Gregg (Non Admin)",
+      "resource_count": 32,
+      "subtitle": "2 apps, 28 flows, 2 agents"
+    },
+    {
+      "name": "Unknown (ed09adaa-4210-4235-bc92-404d05c1e930)",
+      "resource_count": 2,
+      "subtitle": "2 apps, 0 flows, 0 agents"
+    }
+  ],
+  "flowStatus": [
+    {
+      "status": "activated",
+      "count": 0,
+      "percentage": 0.0
+    },
+    {
+      "status": "deactivated",
+      "count": 0,
+      "percentage": 0.0
+    },
+    {
+      "status": "suspended",
+      "count": 0,
+      "percentage": 0.0
+    },
+    {
+      "status": "unknown",
+      "count": 60,
+      "percentage": 100.0
+    }
+  ],
+  "topEnvironments": [
+    {
+      "name": "Gregg US Prod",
+      "total_resources": 57
+    },
+    {
+      "name": "Default Env",
+      "total_resources": 56
+    },
+    {
+      "name": "LocationTest",
+      "total_resources": 48
+    },
+    {
+      "name": "GreggEarlyRelease",
+      "total_resources": 39
+    },
+    {
+      "name": "advisoractiontest",
+      "total_resources": 6
+    },
+    {
+      "name": "PipelineHost",
+      "total_resources": 5
+    },
+    {
+      "name": "greggpacclitest",
+      "total_resources": 3
+    },
+    {
+      "name": "mdyellowtest",
+      "total_resources": 3
+    }
+  ],
+  "topConnectors": [
+    {
+      "name": "Dataverse",
+      "usage_count": 109
+    },
+    {
+      "name": "Office 365",
+      "usage_count": 5
+    },
+    {
+      "name": "Logic Flows",
+      "usage_count": 4
+    },
+    {
+      "name": "SharePoint",
+      "usage_count": 3
+    },
+    {
+      "name": "Power Apps for App Makers",
+      "usage_count": 2
+    },
+    {
+      "name": "Power Platform Admin",
+      "usage_count": 2
+    }
+  ],
+  "environmentsByType": [
+    {
+      "type": "Sandbox",
+      "count": 17,
+      "percentage": 70.8
+    },
+    {
+      "type": "Production",
+      "count": 3,
+      "percentage": 12.5
+    },
+    {
+      "type": "Developer",
+      "count": 3,
+      "percentage": 12.5
+    },
+    {
+      "type": "Default",
+      "count": 1,
+      "percentage": 4.2
+    }
+  ],
+  "premiumVsStandard": {
+    "premium_count": 0,
+    "standard_count": 161,
+    "premium_percentage": 0.0,
+    "standard_percentage": 100.0
+  },
+  "metadata": {
+    "fields_loaded": 113
+  }
+}
